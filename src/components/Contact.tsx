@@ -2,10 +2,12 @@
 import React from 'react';
 import "./Home.css";
 import Suicune from '../assets/DarkSuicune.jpg';
+import { useNavigate } from 'react-router';
 
 type ImageSource = string | null;
 
 const Contact: React.FC = () => {
+  let navigate = useNavigate();
     const [selectedImage, setSelectedImage] = React.useState(null);
 
     const user = {
@@ -66,7 +68,7 @@ const Contact: React.FC = () => {
             <label className='label2'>
                 {user.email}
             </label>
-            <button type='submit' className='submit1'>
+            <button type='submit' className='submit1' onClick={()=>navigate('/home')}>
                 Sair
             </button>
         </div>

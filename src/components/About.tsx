@@ -2,8 +2,10 @@
 import React from 'react';
 import './About.css';
 import b2bitLogo from '../assets/B2Bit Logo.png'
+import { useNavigate } from 'react-router';
 
 const About: React.FC = () => {
+  let navigate = useNavigate();
   return (
     <>
     <h1 className="title1">Desafio B2bit</h1>
@@ -39,7 +41,7 @@ const About: React.FC = () => {
           <label className="label1">Submit</label>
         </button>
 
-        <button className="submit2">
+        <button className="submit2" onClick={()=>navigate('/home')}>
           <label className="label1">Cancel</label>
         </button>
       </div>
