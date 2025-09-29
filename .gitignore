@@ -1,24 +1,30 @@
-# Logs
-logs
-*.log
+# Diretórios de Build e Cache
+###################
+/dist
+/node_modules
+/.vite
+
+# Logs e Cache de Pacotes
+###################
 npm-debug.log*
-yarn-debug.log*
 yarn-error.log*
+yarn-debug.log*
 pnpm-debug.log*
-lerna-debug.log*
+pnpm-lock.yaml
 
-node_modules
-dist
-dist-ssr
-*.local
+# Arquivos de Ambiente (Secrets)
+###################
+# Mantenha o arquivo .env no controle de versão se for apenas para variáveis padrão.
+# IGNORE TODOS os arquivos .local que podem conter segredos.
+.env.local
+.env.*.local
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# Arquivos de IDEs e Sistemas Operacionais
+###################
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+/coverage
+/.idea
+
+# VS Code - Opcional, ignore apenas se contiver dados de sessão
+.vscode/
