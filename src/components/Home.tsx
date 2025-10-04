@@ -3,9 +3,26 @@ import React from 'react';
 import './Home.css'
 import b2bitLogo from '../assets/B2Bit Logo.png'
 import { useNavigate } from 'react-router';
+import ShadowSuicune from '../assets/DarkSuicune.jpg'
+import GentileSuicune from '../assets/SuicuneProfile.jpg'
 
 const Home: React.FC = () => {
   let navigate = useNavigate();
+
+  let users = [
+    {
+        nome: "ShadowSuicune",
+        email: "shadowsuicune@mail.com",
+        senha: "shadowS45",
+        image: ShadowSuicune
+    },
+    {
+        nome: "GentileSuicune",
+        email: "gentilesuicune@mail.com",
+        senha: "gentileking77",
+        image: GentileSuicune
+    }
+  ]
   return (
   <>
       <h1 className="title1">Desafio B2bit</h1>

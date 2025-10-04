@@ -1,7 +1,8 @@
 // src/components/Contact.tsx
 import React from 'react';
 import "./Home.css";
-import Suicune from '../assets/DarkSuicune.jpg';
+import ShadowSuicune from '../assets/DarkSuicune.jpg'
+import GentileSuicune from '../assets/SuicuneProfile.jpg'
 import { useNavigate } from 'react-router';
 
 type ImageSource = string | null;
@@ -11,9 +12,10 @@ const Contact: React.FC = () => {
     const [selectedImage, setSelectedImage] = React.useState(null);
 
     const user = {
-        nome: "ShadowSuicune22",
-        email: "shadowsuicune@mail.com",
-        image: Suicune
+        nome: "GentileSuicune",
+        email: "gentilesuicune@mail.com",
+        senha: "gentileking77",
+        image: GentileSuicune
     }
     const fileInputRef = React.useRef<HTMLInputElement>(null);
 
@@ -63,9 +65,8 @@ const Contact: React.FC = () => {
             
             
             <label className='label1'>
-                {user.nome}
-            </label>
-            <label className='label2'>
+                <b>{user.nome}</b>
+                <br/>
                 {user.email}
             </label>
             <button type='submit' className='submit1' onClick={()=>navigate('/home')}>
