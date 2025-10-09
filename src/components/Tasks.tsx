@@ -19,8 +19,21 @@ function Tasks(props){
                             <br/>
                             {task.email}
                         </label>
+                        <button
+                            className="submit1"
+                            onClick={()=>props.viewUser(task)}
+                        >
+                            <label className="label1">Visualizar</label>
+                        </button>
+                        <button
+                            className="submit2"
+                            onClick={()=>props.removeUser(task.id)}
+                        >
+                            <label className="label1">Deletar</label>
+                        </button>
                     </div>
                 </li>
+                
                 ))}
             </ul>
     );
